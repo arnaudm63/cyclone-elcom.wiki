@@ -1,37 +1,42 @@
-**[List of material suppliers](List-of-suppliers)**
-
-Screws
+Vis
 --
-| Item | Amount |
+| Objet | Qté |
 |---|---|
 | M3x18mm | 43 |
 | M3x10mm | 16 |
 | M3x20mm | 4 |
 | M3x8mm | 6 |
 | M3x25mm | 5 |
-| set/grub screw M3x4mm | 3 |
 
-Washers
+Rondelles
 --
-| Item | Amount |
+| Objet | Qté |
 |---|---|
 | M3 | 8 |
 | M8 | 6 |
 
-Nuts
+Ecrous
 --
-| Item | Amount |
+| Objet | Qté |
 |---|---|
 | M3 | 67 |
 | M8 | 11 |
-| locking M8 | 2 |
+| M8 freiné | 2 |
 
-Bearings
+Roulements
 --
-| Item | Amount |
+| Objet | Qté |
 |---|---|
 | LM8UU | 11 |
 | B608ZZ | 5 |
+
+Profilés aluminium 20x20 (Elcom)
+--
+| Item | Amount |
+|---|---|
+| Lg 210mm | 2 |
+| Lg 150mm | 2 |
+| Lg 250mm | 2 |
 
 Smooth rods
 --
@@ -51,18 +56,18 @@ Threaded rods
 
 Miscellaneous
 --
-| Item | Amount |
+| Objet | Qté |
 |---|---|
 | Endstop switch | 2 |
-| Mega3D electronics | 1 |
+| Carte RAMPS 1.4 | 1 |
+| Carte MEGA 1280 ou 2560 | 1 |
+| Carte Pololu A4944 | 3 |
 | 12V power supply (min. 2 Amp) | 1 |
 | Spring \* | 4 |
-| Main base (wood or plexiglass). 280x250mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_base_template_A4.pdf) | 1 |
 | Work base (wood or plexiglass). 215x120mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
-| Silicone tube 12x16x50mm | 1 meter |
-| NEMA 17 motor | 3 |
+| Moteur | 3 |
 | Cable guide tube | 1 meter |
-| Probe cable (w/ crocodile clips) | 1 |
+| Pince croco | 1 |
 
 \* The springs should have approximately the following characteristics. The most important fact is that they should slide easily in a 8mm threaded rod.
 ```
@@ -72,14 +77,4 @@ Wire: 1mm
 Turns: 5
 End type: closed, not ground
 ```
-
-Please help other builders by fixing the wiki if you spot any mistake. Thanks! :-)
---
-
-Credits
---
-* Roberto Barrilero
-* Carlos Garcia Saura
-* *Add your name here if you contribute to the wiki*
-
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
