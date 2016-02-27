@@ -2,8 +2,8 @@ Cliquer sur une image pour télécharger le fichier STL
 --
 | Image | Nom | Qté |
 |---|---|---|
-| ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Equerre.jpg) | Equerre | une chiée |
-| ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/M3_nut.jpg) | M3_nut | x |
+| ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Equerre.jpg) | Equerre | 16 |
+| ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/M3_nut.jpg) | M3_nut | 58 |
 | ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Support_axe_lisse.jpg) | Support barre lisse | 8 |
 | ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Support_Roulement.jpg) | Support roulement | 3 |
 | ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Support_Roulement_arriere.jpg) | Support roulement arrière | 1 |
