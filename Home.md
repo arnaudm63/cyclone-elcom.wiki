@@ -1,4 +1,4 @@
-# Documentation pour Fork Cycole PCB Factory - Elcom Edition
+# Documentation Cyclone PCB Factory - Elcom Edition
 
 ![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/COVER.jpg)  
 
