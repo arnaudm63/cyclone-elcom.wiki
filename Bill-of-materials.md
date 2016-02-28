@@ -66,7 +66,7 @@ Divers
 | Alimentation 12V (min. 2 Amp) | 1 |
 | Ressorts\* | 4 |
 | Plaque de plexiglass. 215x120mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
-| Moteur 28BYJ-48 | 3 |
+| Moteur 28BYJ-48 [Modif à faire](http://www.electronicsmayhem.com/?p=13) | 3 |
 | Cable guide tube | 1 metre |
 | Pince croco | 1 |
 
