@@ -4,6 +4,7 @@ Vis
 |---|---|
 | M3x18mm | 43 |
 | M3x10mm | 16 |
+| M3x12mm | 32 |
 | M3x20mm | 4 |
 | M3x8mm | 6 |
 | M3x25mm | 5 |
@@ -19,7 +20,7 @@ Ecrous
 --
 | Objet | Qté |
 |---|---|
-| M3 | 67 |
+| M3 | 100 |
 | M8 | 11 |
 | M8 freiné | 2 |
 
@@ -38,7 +39,7 @@ Profilés aluminium 20x20 (Elcom)
 | Lg 150mm | 2 |
 | Lg 250mm | 2 |
 
-Smooth rods
+Barre Inox
 --
 | Item | Amount |
 |---|---|
@@ -46,7 +47,7 @@ Smooth rods
 | 8x150mm | 2 |
 | 8x250mm | 2 |
 
-Threaded rods
+Tige filetée
 --
 | Item | Amount |
 |---|---|
@@ -54,27 +55,27 @@ Threaded rods
 | M8x290mm | 1 |
 | M8x95mm | 1 |
 
-Miscellaneous
+Divers
 --
 | Objet | Qté |
 |---|---|
-| Endstop switch | 2 |
+| Capteur fin de course | 2 |
 | Carte RAMPS 1.4 | 1 |
 | Carte MEGA 1280 ou 2560 | 1 |
 | Carte Pololu A4944 | 3 |
-| 12V power supply (min. 2 Amp) | 1 |
-| Spring \* | 4 |
-| Work base (wood or plexiglass). 215x120mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
-| Moteur | 3 |
-| Cable guide tube | 1 meter |
+| Alimentation 12V (min. 2 Amp) | 1 |
+| Ressorts\* | 4 |
+| Plaque de plexiglass. 215x120mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
+| Moteur 28BYJ-48 | 3 |
+| Cable guide tube | 1 metre |
 | Pince croco | 1 |
 
-\* The springs should have approximately the following characteristics. The most important fact is that they should slide easily in a 8mm threaded rod.
+\* Les ressorts doivent avoir approximativement les dimensions suivantes :
 ```
-Length: 15mm
-External diameter: 11mm
-Wire: 1mm
-Turns: 5
-End type: closed, not ground
+Longueur: 15mm
+Diamètre extérieur: 11mm
+Diamètre fil: 1mm
+Spires: 5
+
 ```
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
