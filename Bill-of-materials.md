@@ -39,7 +39,6 @@ Profilés aluminium 20x20 (Elcom)
 | Lg 155mm | 4 |
 | Lg 220mm | 2 |
 | Lg 200mm | 2 |
-|---|---|
 | TOTAL | 1710mm |
 
 Barre Inox
@@ -49,6 +48,7 @@ Barre Inox
 | 8x210mm | 2 |
 | 8x150mm | 2 |
 | 8x250mm | 2 |
+| TOTAL | 1220mm |
 
 Tige filetée
 --
@@ -57,6 +57,7 @@ Tige filetée
 | M8x205mm | 1 |
 | M8x290mm | 1 |
 | M8x95mm | 1 |
+| TOTAL | 590mm |
 
 Divers
 --
