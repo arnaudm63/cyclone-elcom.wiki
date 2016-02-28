@@ -35,9 +35,12 @@ Profilés aluminium 20x20 (Elcom)
 --
 | Item | Amount |
 |---|---|
-| Lg 210mm | 2 |
-| Lg 150mm | 2 |
-| Lg 250mm | 2 |
+| Lg 125mm | 2 |
+| Lg 155mm | 4 |
+| Lg 220mm | 2 |
+| Lg 200mm | 2 |
+|---|---|
+| TOTAL | 1710mm |
 
 Barre Inox
 --
