@@ -62,7 +62,7 @@ Divers
 | Capteur fin de course | 2 |
 | Carte RAMPS 1.4 | 1 |
 | Carte MEGA 1280 ou 2560 | 1 |
-| Carte Pololu A4944 | 3 |
+| Carte Pololu A4988 | 3 |
 | Alimentation 12V (min. 2 Amp) | 1 |
 | Ressorts\* | 4 |
 | Plaque de plexiglass. 215x120mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
