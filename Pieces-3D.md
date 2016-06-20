@@ -19,6 +19,6 @@ Cliquer sur une image pour télécharger le fichier STL
 | [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Support_moteur_Axe_X.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Support_moteur_Axe_X.stl) | Support moteur axe X | 1 |
 | [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Support_moteur_Axe_Y.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Support_moteur_Axe_Y.stl) | Support moteur axe Y | 1 |
 | [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Entretoise_Axe_X.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Entretoise_Axe_X.stl) | Entretoise axe X | 1 |
-| [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Entretoise_Axe_Y.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Entretoise_Axe_Y.stl) | Entretoise axe Y | 1 |
+| [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Entretoise_Axe_Y.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Entretoise_Axe_Y.stl) | Entretoise axe Y | 2 |
 | [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Chariot_X.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Chariot_X.stl) | Chariot Axe X | 1 |
 | [![Photo](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Support_etau.jpg)] (https://github.com/arnaudm63/cyclone-elcom/blob/master/Sources/STL/Support_Etau.stl) | Support étau | 4 |
