@@ -34,7 +34,7 @@
 * Sertir les connecteurs unitaire à l'extrémité de chaque fil
 * Une fois les 4 fils sertis, les clipper dans une fiche femelle 4 pôles
 
-![Cordon Moteur](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Cordon_Moteur-2.jpg)
+![Cordon Moteur](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Cordon_moteur-2.jpg)
 
 **Etape 6 : Cablage des end-stops**
 * Texte
