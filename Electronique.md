@@ -22,19 +22,19 @@
 ![Driver](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Driver_2.jpg)
 * Baisser le potentiomètre d'intensité au minimum _(rajouter comment le mesurer)_
 
-![Driver](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Driver_3.jpg)
+![Driver](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Ramps_4.jpg)
 
 **Etape 4 : Assemblage des composants**
 * Texte
 
 **Etape 5 : Fabrication des nappes pour les moteurs**
 * Les cordons proviennent d'un vieux cable réseau : 4 paires de 2 fils
-* Sertir les connecteurs unitaire à l'extrémité de chaque fil
 
 ![Cordon Moteur](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Cordon_Moteur_1.jpg)
+* Sertir les connecteurs unitaire à l'extrémité de chaque fil
 * Une fois les 4 fils sertis, les clipper dans une fiche femelle 4 pôles
 
-![Cordon Moteur](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Cordon_Moteur_2.jpg)
+![Cordon Moteur](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Electronique/Cordon_Moteur-2.jpg)
 
 **Etape 6 : Cablage des end-stops**
 * Texte
