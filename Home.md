@@ -7,8 +7,8 @@ Notice d'assemblage (en cours d'écriture)
 --
 Voici la [**nomenclature**](Bill-of-materials) et la liste des [**pièces 3D**](Pieces-3D)  
 
-1. [**Assemblage de l'axe Y**](Axe-Y)  
-1. [**Assemblage de l'axe X**](Axe-X)  
+[**1-Assemblage de l'axe Y**](1-Axe-Y)  
+[**2-Assemblage de l'axe X**](1-Axe-X)  
 1. [**Assemblage de l'axe Z**](Axe-Z)
 1. [**Connection de l'électronique**](Electronique)
 1. [**Logiciels**](Logiciels)
