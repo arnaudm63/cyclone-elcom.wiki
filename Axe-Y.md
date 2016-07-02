@@ -8,7 +8,7 @@ Etape 1 : barre arrière
 * 6 support d'écrou
 * 1 Support roulement arrière
 * 2 supports barre lisse
-![Axe-Y_Arriere](https://github.com/arnaudm63/cyclone-elcom/blob/media/axe_y/Axe-Y_Arriere.jpg)
+![Axe-Y_Arriere](https://github.com/arnaudm63/cyclone-elcom/blob/master/Media/Axe_Y/Axe-Y_Arriere.jpg)
 
 Etape 2 : barre avant
 * Barre elcom lg 295mm
