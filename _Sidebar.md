@@ -9,6 +9,6 @@
 - [[3. Chassis|Chassis-(FR)]]
 - [[5. Axe Z|Axe Z-(FR)]]
 - [[6. Electronique|Electronique-(FR)]]
-- [[A. Nomenclature|Bill of Materials-(FR)]]
+- [[A. Nomenclature|Nomenclature-(FR)]]
 - [[B. Pieces 3D|Pieces 3D-(FR)]]
 
